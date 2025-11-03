@@ -1,0 +1,50 @@
+{
+  "test_info": {
+    "date": "2025-10-31T19:26:41.653967",
+    "project_root": "C:\\laragon\\www\\ai",
+    "status": "completed",
+    "end_time": "2025-10-31T19:26:41.662742",
+    "duration_seconds": 0.008775
+  },
+  "tasks": {
+    "asset_downloads": {
+      "status": "warning",
+      "message": "No assets found. Download assets from PolyHaven/Quixel/other sources.",
+      "instruction": "See SCENE_SETUP_GUIDE.md for download instructions"
+    },
+    "asset_organization": {
+      "status": "warning",
+      "message": "No organized assets found. Run: py Python\\asset_organizer.py",
+      "instruction": "Assets need to be organized into Content/Models, Content/Textures, etc."
+    },
+    "asset_index": {
+      "status": "warning",
+      "message": "Asset index exists but is empty. Import assets first.",
+      "instruction": "Import assets into Unreal Engine, then run: py Python\\asset_indexer.py"
+    },
+    "unreal_project": {
+      "status": "warning",
+      "message": "Unreal project ready but no levels created yet.",
+      "instruction": "Create a level in Unreal Editor: File > New Level > Empty Level"
+    },
+    "scene_components": {
+      "status": "warning",
+      "message": "No levels found. Create scene in Unreal Editor.",
+      "instruction": "File > New Level > Empty Level, then add lighting and assets"
+    },
+    "integration_ready": {
+      "status": "pass",
+      "message": "All integration components ready",
+      "components_ready": 4,
+      "total_components": 4
+    }
+  },
+  "summary": {
+    "total": 6,
+    "passed": 1,
+    "warnings": 5,
+    "errors": 0,
+    "overall_status": "⚠️  WARNINGS (Action Needed)",
+    "completion_rate": 16.7
+  }
+}

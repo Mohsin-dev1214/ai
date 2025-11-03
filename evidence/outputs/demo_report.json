@@ -1,0 +1,197 @@
+{
+  "demo_info": {
+    "date": "2025-10-31T18:47:50.210288",
+    "project_root": "C:\\laragon\\www\\ai",
+    "status": "completed",
+    "end_time": "2025-10-31T18:48:03.621187",
+    "duration_seconds": 13.41
+  },
+  "day1_tasks": {
+    "asset_manager": {
+      "status": "success",
+      "duration_seconds": 0.0,
+      "result": "<asset_manager.AssetManager object at 0x0000019776640440>",
+      "timestamp": "2025-10-31T18:47:50.217379",
+      "project_info": {
+        "project_root": "C:\\laragon\\www\\ai",
+        "content_path": "C:\\laragon\\www\\ai\\Content",
+        "assets_path": "C:\\laragon\\www\\ai\\Content\\ImportedAssets",
+        "config": {
+          "asset_sources": {
+            "comfyui": {
+              "enabled": true,
+              "output_path": "Content/ImportedAssets/ComfyUI",
+              "api_endpoint": "http://localhost:8188",
+              "watch_interval": 5.0,
+              "auto_download": true,
+              "auto_import": true
+            },
+            "quixel_bridge": {
+              "enabled": true,
+              "output_path": "Content/ImportedAssets/Quixel",
+              "type": "external"
+            },
+            "sketchfab": {
+              "enabled": true,
+              "output_path": "Content/ImportedAssets/Sketchfab",
+              "type": "external",
+              "api_key_required": true
+            },
+            "polyhaven": {
+              "enabled": true,
+              "output_path": "Content/ImportedAssets/PolyHaven",
+              "type": "external",
+              "api_endpoint": "https://api.polyhaven.com"
+            },
+            "ambientcg": {
+              "enabled": true,
+              "output_path": "Content/ImportedAssets/AmbientCG",
+              "type": "external",
+              "api_endpoint": "https://ambientcg.com/api/v2"
+            }
+          },
+          "auto_import": true,
+          "import_formats": [
+            ".fbx",
+            ".obj",
+            ".gltf",
+            ".usd",
+            ".usda"
+          ],
+          "texture_formats": [
+            ".png",
+            ".jpg",
+            ".exr",
+            ".hdr"
+          ],
+          "watch_directories": []
+        }
+      }
+    },
+    "asset_organizer_structure": {
+      "status": "success",
+      "duration_seconds": 0.01,
+      "result": "None",
+      "timestamp": "2025-10-31T18:47:50.231553"
+    },
+    "naming_conventions": {
+      "status": "success",
+      "duration_seconds": 0.0,
+      "result": {
+        "models": {
+          "prefix": "SM_",
+          "pattern": "^SM_[A-Z][a-zA-Z0-9_]+$",
+          "description": "Static Mesh: SM_ObjectName"
+        },
+        "textures": {
+          "prefix": "T_",
+          "suffixes": {
+            "diffuse": "_D",
+            "normal": "_N",
+            "roughness": "_R",
+            "metallic": "_M",
+            "ao": "_AO",
+            "emissive": "_E"
+          },
+          "pattern": "^T_[A-Z][a-zA-Z0-9_]+(_[DNRAOME])?$",
+          "description": "Texture: T_ObjectName_Type"
+        },
+        "materials": {
+          "prefix": "M_",
+          "pattern": "^M_[A-Z][a-zA-Z0-9_]+$",
+          "description": "Material: M_MaterialName"
+        },
+        "blueprints": {
+          "prefix": "BP_",
+          "pattern": "^BP_[A-Z][a-zA-Z0-9_]+$",
+          "description": "Blueprint: BP_ClassName"
+        }
+      },
+      "timestamp": "2025-10-31T18:47:50.231964"
+    },
+    "asset_indexing": {
+      "status": "success",
+      "duration_seconds": 0.01,
+      "result": {
+        "project_root": ".",
+        "generated": "2025-10-31T18:47:50.233519",
+        "version": "1.0",
+        "assets": {
+          "models": [],
+          "textures": [],
+          "materials": [],
+          "blueprints": [],
+          "animations": [],
+          "audio": [],
+          "maps": [],
+          "hdri": []
+        },
+        "statistics": {
+          "total_assets": 0,
+          "total_size_mb": 0.0,
+          "by_category": {}
+        }
+      },
+      "timestamp": "2025-10-31T18:47:50.238500"
+    },
+    "export_index": {
+      "status": "success",
+      "duration_seconds": 0.01,
+      "result": "Config\\AssetIndex.json",
+      "timestamp": "2025-10-31T18:47:50.245562"
+    },
+    "comfyui_index": {
+      "status": "success",
+      "duration_seconds": 0.01,
+      "result": {
+        "comfyui_ready": {
+          "models": [],
+          "textures": [],
+          "hdri": []
+        },
+        "count": 0,
+        "exported": "2025-10-31T18:47:50.251060"
+      },
+      "timestamp": "2025-10-31T18:47:50.251087"
+    }
+  },
+  "day2_tasks": {
+    "service_init": {
+      "status": "success",
+      "duration_seconds": 0.0,
+      "result": "<integration_service.IntegrationService object at 0x0000019776640440>",
+      "timestamp": "2025-10-31T18:47:50.255717"
+    },
+    "comfyui_client": {
+      "status": "success",
+      "duration_seconds": 4.14,
+      "result": false,
+      "timestamp": "2025-10-31T18:47:54.398851",
+      "connection_test": {
+        "status": "success",
+        "duration_seconds": 4.12,
+        "result": false,
+        "timestamp": "2025-10-31T18:47:58.518723"
+      }
+    },
+    "asset_watcher": {
+      "status": "success",
+      "duration_seconds": 0.0,
+      "result": "None",
+      "timestamp": "2025-10-31T18:47:58.522208"
+    },
+    "service_start": {
+      "status": "success",
+      "duration_seconds": 4.09,
+      "result": "None",
+      "timestamp": "2025-10-31T18:48:02.611583",
+      "stop_test": {
+        "status": "success",
+        "duration_seconds": 0.01,
+        "result": "None",
+        "timestamp": "2025-10-31T18:48:03.620362"
+      }
+    }
+  },
+  "evidence": {}
+}

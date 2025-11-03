@@ -1,0 +1,20 @@
+{
+  "project_root": ".",
+  "generated": "2025-10-31T18:47:50.239277",
+  "version": "1.0",
+  "assets": {
+    "models": [],
+    "textures": [],
+    "materials": [],
+    "blueprints": [],
+    "animations": [],
+    "audio": [],
+    "maps": [],
+    "hdri": []
+  },
+  "statistics": {
+    "total_assets": 0,
+    "total_size_mb": 0.0,
+    "by_category": {}
+  }
+}

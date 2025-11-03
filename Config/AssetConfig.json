@@ -1,0 +1,50 @@
+{
+    "asset_sources": {
+        "comfyui": {
+            "enabled": true,
+            "output_path": "Content/ImportedAssets/ComfyUI",
+            "api_endpoint": "http://localhost:8188",
+            "watch_interval": 5.0,
+            "auto_download": true,
+            "auto_import": true
+        },
+        "quixel_bridge": {
+            "enabled": true,
+            "output_path": "Content/ImportedAssets/Quixel",
+            "type": "external"
+        },
+        "sketchfab": {
+            "enabled": true,
+            "output_path": "Content/ImportedAssets/Sketchfab",
+            "type": "external",
+            "api_key_required": true
+        },
+        "polyhaven": {
+            "enabled": true,
+            "output_path": "Content/ImportedAssets/PolyHaven",
+            "type": "external",
+            "api_endpoint": "https://api.polyhaven.com"
+        },
+        "ambientcg": {
+            "enabled": true,
+            "output_path": "Content/ImportedAssets/AmbientCG",
+            "type": "external",
+            "api_endpoint": "https://ambientcg.com/api/v2"
+        }
+    },
+    "auto_import": true,
+    "import_formats": [
+        ".fbx",
+        ".obj",
+        ".gltf",
+        ".usd",
+        ".usda"
+    ],
+    "texture_formats": [
+        ".png",
+        ".jpg",
+        ".exr",
+        ".hdr"
+    ],
+    "watch_directories": []
+}
